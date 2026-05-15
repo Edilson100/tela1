@@ -55,7 +55,7 @@ class Ui_MainWindow(object):
         self.groupBox_2.setGeometry(QtCore.QRect(440, 60, 391, 221))
         self.groupBox_2.setObjectName("groupBox_2")
         self.pushButton = QtWidgets.QPushButton(self.groupBox_2)
-        self.pushButton.setGeometry(QtCore.QRect(30, 30, 311, 23))
+        self.pushButton.setGeometry(QtCore.QRect(30, 30, 311, 24))
         self.pushButton.setObjectName("pushButton")
         self.pushButton_2 = QtWidgets.QPushButton(self.groupBox_2)
         self.pushButton_2.setGeometry(QtCore.QRect(30, 60, 311, 23))
